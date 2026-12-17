@@ -30,6 +30,23 @@ I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business p
 
 <img src="./assets/divider.svg" width="100%" />
 
+## 📦 Automation Hub
+
+<p align="center">
+  <a href="https://github.com/DanielBehbudi/automation-hub"><img src="https://raw.githubusercontent.com/DanielBehbudi/automation-hub/main/assets/banner.svg" alt="Automation Hub" width="100%" /></a>
+</p>
+
+| | Project | What it automates |
+|---|---|---|
+| 🔥 | [AI Lead Qualifier](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/ai-lead-qualifier) | n8n + Claude score every lead, hot leads go to Slack |
+| 📝 | [Meeting Notes → Tasks](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/meeting-notes-to-tasks) | Transcripts become summaries and Notion tasks |
+| 🧾 | [Invoice Extractor](https://github.com/DanielBehbudi/automation-hub/tree/main/ai-agents/invoice-extractor) | Any PDF invoice → one clean CSV |
+| 📬 | [Inbox Triage Agent](https://github.com/DanielBehbudi/automation-hub/tree/main/ai-agents/inbox-triage-agent) | Unread emails sorted by priority, replies drafted |
+| 🧠 | [Business CRM MCP Server](https://github.com/DanielBehbudi/automation-hub/tree/main/mcp-servers/business-crm-mcp) | Claude manages contacts, deals and pipeline |
+| ⚡ | [Zapier Code Steps](https://github.com/DanielBehbudi/automation-hub/tree/main/zapier/code-steps) | Lead cleaning, order parsing, business-hours routing |
+
+<img src="./assets/divider.svg" width="100%" />
+
 ## 🧰 Automation Stack
 
 <p align="center">
