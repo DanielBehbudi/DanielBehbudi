@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Daniel Behbudi – Automation &amp; AI Expert" width="100%" />
+  <img src="./assets/hero.svg?v=3" alt="Daniel Behbudi – Automation &amp; AI Expert" width="100%" />
 </p>
 
 <p align="center">
@@ -8,27 +8,27 @@
   <img src="https://komarev.com/ghpvc/?username=DanielBehbudi&label=Views&color=0B1020&style=for-the-badge" alt="Profile views" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## ⚡ About
 
 I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business processes with **Zapier, Make, n8n** and **AI agents like Claude**, so teams spend less time on repetitive work and more time on what really matters.
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Automation, AI Agents, Result, Based in" width="100%" />
+  <img src="./assets/about.svg?v=3" alt="Automation, AI Agents, Result, Based in" width="100%" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 🔁 How I Work
 
 <p align="center">
-  <img src="./assets/process.svg" alt="Analyse, Design, Automate, Save time" width="100%" />
+  <img src="./assets/process.svg?v=3" alt="Analyse, Design, Automate, Save time" width="100%" />
 </p>
 
 **What I automate:** lead handling · CRM updates · invoicing · customer onboarding · email & support flows · reporting · document processing with AI
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 🧰 Automation Stack
 
@@ -50,19 +50,15 @@ I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business p
   <img src="https://img.shields.io/badge/Postman-0B1020?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DanielBehbudi&bg_color=070A13&color=E5E7EB&line=A78BFA&point=22D3EE&area=true&area_color=7C3AED&hide_border=true&radius=16&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DanielBehbudi&hide_border=true&border_radius=16&background=0B1020&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=1F2937" alt="GitHub streak" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 <p align="center">
   <b>Let's automate your business together.</b><br />
