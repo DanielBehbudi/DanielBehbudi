@@ -33,6 +33,9 @@
       @keyframes b{50%{opacity:0}}
       .pulse{animation:p 2s ease-out infinite;transform-origin:center;transform-box:fill-box}
       @keyframes p{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(2.6)}}
+      .flow{animation:fl 3s linear infinite}
+      .flow2{animation-delay:1s}.flow3{animation-delay:2s}
+      @keyframes fl{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(150px);opacity:0}}
       .sheen{animation:s 6s ease-in-out infinite}
       @keyframes s{0%{transform:translateX(-400px)}60%,100%{transform:translateX(1400px)}}
     </style>
@@ -60,8 +63,8 @@
     <text class="t fade d1" x="96" y="150" font-size="22" font-weight="500" fill="#FFFFFF" fill-opacity=".7">Hi, I'm</text>
     <text class="t fade d2" x="92" y="222" font-size="72" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Daniel Behbudi</text>
     <g class="fade d3">
-      <text class="t" x="96" y="272" font-size="30" font-weight="700" fill="url(#title)">Full Stack Developer</text>
-      <rect class="cursor" x="392" y="249" width="3" height="30" rx="1.5" fill="#22D3EE"/>
+      <text class="t" x="96" y="272" font-size="30" font-weight="700" fill="url(#title)">Automation &amp; AI Expert</text>
+      <rect class="cursor" x="440" y="249" width="3" height="30" rx="1.5" fill="#22D3EE"/>
     </g>
 
     <!-- chips -->
@@ -73,26 +76,40 @@
         <text x="34" y="21" fill="#E5E7EB">Düsseldorf, Germany</text>
       </g>
       <g transform="translate(304 302)">
-        <rect width="254" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".14"/>
-        <text x="16" y="21" fill="#E5E7EB">React · Node.js · TypeScript</text>
+        <rect width="190" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".14"/>
+        <text x="16" y="21" fill="#E5E7EB">Zapier · Make · n8n</text>
       </g>
-      <g transform="translate(570 302)">
-        <rect width="200" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".14"/>
-        <text x="16" y="21" fill="#E5E7EB">Business × Tech mindset</text>
+      <g transform="translate(506 302)">
+        <rect width="196" height="32" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".14"/>
+        <text x="16" y="21" fill="#E5E7EB">Claude &amp; AI Agents</text>
       </g>
     </g>
 
-    <!-- code card -->
-    <g transform="translate(830 118)"><g class="fade d3">
-      <rect width="290" height="196" rx="16" fill="#0B1020" fill-opacity=".75" stroke="#FFFFFF" stroke-opacity=".12"/>
-      <g class="t" font-family="'SF Mono',ui-monospace,Menlo,Consolas,monospace" font-size="14">
-        <text x="20" y="36" fill="#6B7280">// daniel.ts</text>
-        <text x="20" y="66"><tspan fill="#C084FC">const</tspan><tspan fill="#E5E7EB"> daniel = {</tspan></text>
-        <text x="40" y="92"><tspan fill="#67E8F9">role</tspan><tspan fill="#E5E7EB">: </tspan><tspan fill="#86EFAC">"Full Stack"</tspan><tspan fill="#E5E7EB">,</tspan></text>
-        <text x="40" y="116"><tspan fill="#67E8F9">stack</tspan><tspan fill="#E5E7EB">: [</tspan><tspan fill="#86EFAC">"React"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#86EFAC">"Node"</tspan><tspan fill="#E5E7EB">],</tspan></text>
-        <text x="40" y="140"><tspan fill="#67E8F9">focus</tspan><tspan fill="#E5E7EB">: </tspan><tspan fill="#86EFAC">"clean UX"</tspan><tspan fill="#E5E7EB">,</tspan></text>
-        <text x="20" y="166" fill="#E5E7EB">};</text>
+    <!-- workflow card -->
+    <g transform="translate(830 100)" class="t">
+      <rect width="290" height="232" rx="16" fill="#0B1020" fill-opacity=".75" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <text x="20" y="30" font-size="12" font-weight="700" letter-spacing="2" fill="#6B7280">LIVE WORKFLOW</text>
+      <circle cx="262" cy="26" r="4" fill="#34D399"/><circle class="pulse" cx="262" cy="26" r="4" fill="#34D399"/>
+      <line x1="44" y1="66" x2="44" y2="206" stroke="#FFFFFF" stroke-opacity=".15" stroke-width="2" stroke-dasharray="4 5"/>
+      <g><circle class="flow" cx="44" cy="62" r="3.5" fill="#22D3EE"/><circle class="flow flow2" cx="44" cy="62" r="3.5" fill="#A78BFA"/><circle class="flow flow3" cx="44" cy="62" r="3.5" fill="#F472B6"/></g>
+      <g transform="translate(20 46)">
+        <rect width="250" height="44" rx="12" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".1"/>
+        <rect x="10" y="10" width="24" height="24" rx="7" fill="#F59E0B"/><path d="M24 15l-6 8h5l-2 6 6-8h-5z" fill="#fff"/>
+        <text x="46" y="20" font-size="13" font-weight="600" fill="#F3F4F6">Trigger</text>
+        <text x="46" y="36" font-size="12" fill="#9CA3AF">New lead · Form · Email</text>
       </g>
-    </g></g>
+      <g transform="translate(20 112)">
+        <rect width="250" height="44" rx="12" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".1"/>
+        <rect x="10" y="10" width="24" height="24" rx="7" fill="#8B5CF6"/><path d="M22 15v14M15 22h14M17 17l10 10M27 17l-10 10" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="46" y="20" font-size="13" font-weight="600" fill="#F3F4F6">AI Agent</text>
+        <text x="46" y="36" font-size="12" fill="#9CA3AF">Claude analyses &amp; decides</text>
+      </g>
+      <g transform="translate(20 178)">
+        <rect width="250" height="44" rx="12" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".1"/>
+        <rect x="10" y="10" width="24" height="24" rx="7" fill="#10B981"/><path d="M16 22l4 4 8-8" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <text x="46" y="20" font-size="13" font-weight="600" fill="#F3F4F6">Done automatically</text>
+        <text x="46" y="36" font-size="12" fill="#9CA3AF">CRM · Mail · Slack · Sheets</text>
+      </g>
+    </g>
   </g>
 </svg>

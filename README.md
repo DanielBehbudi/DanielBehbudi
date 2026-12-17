@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Daniel Behbudi – Full Stack Developer" width="100%" />
+  <img src="./assets/hero.svg" alt="Daniel Behbudi – Automation &amp; AI Expert" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/danielbehbudi"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
   <a href="https://discord.gg/daniel_dci"><img src="https://img.shields.io/badge/Discord-0B1020?style=for-the-badge&logo=discord&logoColor=A78BFA" alt="Discord" /></a>
-  <a href="https://eventhub-five-jade.vercel.app"><img src="https://img.shields.io/badge/Live_Project-0B1020?style=for-the-badge&logo=vercel&logoColor=F472B6" alt="EventHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=DanielBehbudi&label=Views&color=0B1020&style=for-the-badge" alt="Profile views" />
 </p>
 
@@ -13,30 +12,42 @@
 
 ## ⚡ About
 
-I'm a **Full Stack Developer** from Düsseldorf with a background in **business management**. I like building web apps that are fast, scalable and easy to use, from a clean interface down to a solid backend.
+I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business processes with **Zapier, Make, n8n** and **AI agents like Claude**, so teams spend less time on repetitive work and more time on what really matters.
 
 <p align="center">
-  <img src="./assets/about.svg" alt="Frontend, Backend, Mindset, Based in" width="100%" />
+  <img src="./assets/about.svg" alt="Automation, AI Agents, Result, Based in" width="100%" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
 
-## 🧰 Tech Stack
+## 🔁 How I Work
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,tailwind,sass,html,css,bootstrap&perline=9&theme=dark" alt="Frontend and backend" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,git,linux,postman,ps,ai&perline=8&theme=dark" alt="Languages and tools" />
+  <img src="./assets/process.svg" alt="Analyse, Design, Automate, Save time" width="100%" />
 </p>
+
+**What I automate:** lead handling · CRM updates · invoicing · customer onboarding · email & support flows · reporting · document processing with AI
 
 <img src="./assets/divider.svg" width="100%" />
 
-## 🚀 Featured Project
+## 🧰 Automation Stack
 
 <p align="center">
-  <a href="https://eventhub-five-jade.vercel.app">
-    <img src="./assets/project.svg" alt="EventHub – discover events across Germany" width="100%" />
-  </a>
+  <img src="https://img.shields.io/badge/Zapier-0B1020?style=for-the-badge&logo=zapier&logoColor=FF4F00" alt="Zapier" />
+  <img src="https://img.shields.io/badge/Make-0B1020?style=for-the-badge&logo=make&logoColor=A78BFA" alt="Make" />
+  <img src="https://img.shields.io/badge/n8n-0B1020?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude-0B1020?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-0B1020?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Webhooks-0B1020?style=for-the-badge&logo=webhooks&logoColor=22D3EE" alt="Webhooks" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Sheets-0B1020?style=for-the-badge&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Airtable-0B1020?style=for-the-badge&logo=airtable&logoColor=18BFFF" alt="Airtable" />
+  <img src="https://img.shields.io/badge/Notion-0B1020?style=for-the-badge&logo=notion&logoColor=FFFFFF" alt="Notion" />
+  <img src="https://img.shields.io/badge/Slack-0B1020?style=for-the-badge&logo=slack&logoColor=E01E5A" alt="Slack" />
+  <img src="https://img.shields.io/badge/HubSpot-0B1020?style=for-the-badge&logo=hubspot&logoColor=FF7A59" alt="HubSpot" />
+  <img src="https://img.shields.io/badge/Gmail-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
+  <img src="https://img.shields.io/badge/Postman-0B1020?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
@@ -54,6 +65,6 @@ I'm a **Full Stack Developer** from Düsseldorf with a background in **business 
 <img src="./assets/divider.svg" width="100%" />
 
 <p align="center">
-  <b>Let's build something great together.</b><br />
+  <b>Let's automate your business together.</b><br />
   <sub>Reach out on <a href="https://linkedin.com/in/danielbehbudi">LinkedIn</a></sub>
 </p>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <clipPath id="c"><rect width="1200" height="300" rx="28"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="180" y1="0" x2="1020" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+    <style>
+      .t{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+      .dot{animation:m 4s linear infinite}.d2{animation-delay:1.33s}.d3{animation-delay:2.66s}
+      @keyframes m{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(840px);opacity:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)" class="t">
+    <rect width="1200" height="300" fill="#070A13"/>
+    <g filter="url(#blur)"><circle cx="600" cy="300" r="220" fill="#7C3AED" opacity=".3"/></g>
+    <text x="600" y="54" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="3" fill="#6B7280">HOW I AUTOMATE YOUR BUSINESS</text>
+    <line x1="180" y1="130" x2="1020" y2="130" stroke="url(#line)" stroke-width="3" stroke-opacity=".5"/>
+    <circle class="dot" cx="180" cy="130" r="5" fill="#fff"/><circle class="dot d2" cx="180" cy="130" r="5" fill="#fff"/><circle class="dot d3" cx="180" cy="130" r="5" fill="#fff"/>
+    <g text-anchor="middle">
+      <g transform="translate(180 130)"><circle r="30" fill="#0B1020" stroke="#A78BFA" stroke-width="2"/><text y="7" font-size="20" font-weight="800" fill="#A78BFA">1</text>
+        <text y="66" font-size="18" font-weight="700" fill="#F3F4F6">Analyse</text><text y="90" font-size="14" fill="#9CA3AF">Map your processes</text><text y="110" font-size="14" fill="#9CA3AF">&amp; find time wasters</text></g>
+      <g transform="translate(460 130)"><circle r="30" fill="#0B1020" stroke="#60A5FA" stroke-width="2"/><text y="7" font-size="20" font-weight="800" fill="#60A5FA">2</text>
+        <text y="66" font-size="18" font-weight="700" fill="#F3F4F6">Design</text><text y="90" font-size="14" fill="#9CA3AF">Plan the workflow</text><text y="110" font-size="14" fill="#9CA3AF">&amp; the right tools</text></g>
+      <g transform="translate(740 130)"><circle r="30" fill="#0B1020" stroke="#22D3EE" stroke-width="2"/><text y="7" font-size="20" font-weight="800" fill="#22D3EE">3</text>
+        <text y="66" font-size="18" font-weight="700" fill="#F3F4F6">Automate</text><text y="90" font-size="14" fill="#9CA3AF">Build with Zapier, Make,</text><text y="110" font-size="14" fill="#9CA3AF">n8n &amp; AI agents</text></g>
+      <g transform="translate(1020 130)"><circle r="30" fill="#0B1020" stroke="#34D399" stroke-width="2"/><text y="7" font-size="20" font-weight="800" fill="#34D399">4</text>
+        <text y="66" font-size="18" font-weight="700" fill="#F3F4F6">Save time</text><text y="90" font-size="14" fill="#9CA3AF">Your team focuses</text><text y="110" font-size="14" fill="#9CA3AF">on what matters</text></g>
+    </g>
+  </g>
+</svg>

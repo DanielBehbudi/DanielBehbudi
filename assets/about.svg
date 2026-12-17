@@ -27,9 +27,9 @@
         <rect x="40" y="40" width="262" height="170" rx="20" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".12"/>
         <rect x="64" y="64" width="44" height="44" rx="12" fill="url(#g1)"/>
         <path d="M78 80l-6 6 6 6M94 80l6 6-6 6M89 76l-6 20" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="64" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#A78BFA">FRONTEND</text>
-        <text x="64" y="166" font-size="17" font-weight="600" fill="#F3F4F6">React · TypeScript</text>
-        <text x="64" y="190" font-size="15" fill="#9CA3AF">Tailwind CSS · Sass</text>
+        <text x="64" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#A78BFA">AUTOMATION</text>
+        <text x="64" y="166" font-size="17" font-weight="600" fill="#F3F4F6">Zapier · Make · n8n</text>
+        <text x="64" y="190" font-size="15" fill="#9CA3AF">Webhooks · APIs · Integrations</text>
       </g>
       <!-- tile 2 -->
       <g class="tile d2">
@@ -37,9 +37,9 @@
         <rect x="350" y="64" width="44" height="44" rx="12" fill="url(#g2)"/>
         <rect x="361" y="75" width="22" height="8" rx="2" stroke="#fff" stroke-width="2.2"/>
         <rect x="361" y="89" width="22" height="8" rx="2" stroke="#fff" stroke-width="2.2"/>
-        <text x="350" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#22D3EE">BACKEND</text>
-        <text x="350" y="166" font-size="17" font-weight="600" fill="#F3F4F6">Node.js · REST APIs</text>
-        <text x="350" y="190" font-size="15" fill="#9CA3AF">Postman · Git · Linux</text>
+        <text x="350" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#22D3EE">AI AGENTS</text>
+        <text x="350" y="166" font-size="17" font-weight="600" fill="#F3F4F6">Claude · ChatGPT</text>
+        <text x="350" y="190" font-size="15" fill="#9CA3AF">AI workflows · Prompting</text>
       </g>
       <!-- tile 3 -->
       <g class="tile d3">
@@ -47,9 +47,9 @@
         <rect x="636" y="64" width="44" height="44" rx="12" fill="url(#g3)"/>
         <rect x="648" y="80" width="20" height="16" rx="3" stroke="#fff" stroke-width="2.2"/>
         <path d="M653 80v-3a2 2 0 012-2h6a2 2 0 012 2v3" stroke="#fff" stroke-width="2.2"/>
-        <text x="636" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#F472B6">MINDSET</text>
-        <text x="636" y="166" font-size="17" font-weight="600" fill="#F3F4F6">Business × Code</text>
-        <text x="636" y="190" font-size="15" fill="#9CA3AF">Clean UX · Scalable apps</text>
+        <text x="636" y="140" font-size="13" font-weight="700" letter-spacing="2" fill="#F472B6">RESULT</text>
+        <text x="636" y="166" font-size="17" font-weight="600" fill="#F3F4F6">Less manual work</text>
+        <text x="636" y="190" font-size="15" fill="#9CA3AF">Faster, error-free processes</text>
       </g>
       <!-- tile 4 -->
       <g class="tile d4">
