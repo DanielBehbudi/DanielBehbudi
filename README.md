@@ -36,18 +36,19 @@ I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business p
   <a href="https://github.com/DanielBehbudi/automation-hub"><img src="https://raw.githubusercontent.com/DanielBehbudi/automation-hub/main/assets/banner.svg" alt="Automation Hub" width="100%" /></a>
 </p>
 
-**18 ready-to-import n8n workflows** plus Claude AI agents, an MCP server and Zapier code steps.
+**19 n8n workflows** and **5 Make scenarios**, ready to import, plus Claude AI agents, an MCP server and Zapier code steps.
 
 | Area | Automations |
 |---|---|
 | 💼 **Sales** | [AI Lead Qualifier](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/ai-lead-qualifier) · [Cold Email Personalizer](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/cold-email-personalizer) · [Stale Deal Follow-ups](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/crm-deal-follow-up) |
 | 📣 **Marketing** | [Blog → Social Media Posts](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/blog-to-social-posts) · [Google Review Responder](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/review-responder) · [Competitor Website Watch](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/competitor-watch) |
-| 🎧 **Customer Support** | [Support Email Router](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/support-ticket-router) · [Website AI Chatbot](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/website-ai-chatbot) |
+| 🎧 **Customer Support** | [Support Email Router](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/support-ticket-router) · [Website AI Chatbot](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/website-ai-chatbot) · [WhatsApp AI Customer Service Bot](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/whatsapp-ai-bot) |
 | 💶 **Finance** | [Receipt Scanner (Telegram)](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/receipt-scanner-telegram) · [Overdue Invoice Reminders](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/invoice-payment-reminders) |
 | 🧑‍💼 **HR & Recruiting** | [AI CV Screener](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/cv-screener) · [New Employee Onboarding](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/employee-onboarding) |
 | ⚡ **Productivity** | [Meeting Notes → Notion Tasks](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/meeting-notes-to-tasks) · [Personal AI Assistant (Telegram)](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/telegram-ai-assistant) · [Daily AI Morning Briefing](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/daily-ai-briefing) |
 | 🛠️ **IT & Operations** | [Website Uptime Monitor](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/website-uptime-monitor) |
 | 🛒 **E-Commerce** | [SEO Product Description Generator](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/product-description-generator) · [Order → Invoice Email](https://github.com/DanielBehbudi/automation-hub/tree/main/n8n-workflows/order-to-invoice) |
+| 🟣 **Make** | [AI Lead Qualifier](https://github.com/DanielBehbudi/automation-hub/tree/main/make-scenarios/ai-lead-qualifier) · [Website AI Chatbot](https://github.com/DanielBehbudi/automation-hub/tree/main/make-scenarios/website-chatbot) · [Support Request Router](https://github.com/DanielBehbudi/automation-hub/tree/main/make-scenarios/support-request-router) · [Blog RSS → Social Media Posts](https://github.com/DanielBehbudi/automation-hub/tree/main/make-scenarios/rss-to-social-posts) · [Review Reply Assistant](https://github.com/DanielBehbudi/automation-hub/tree/main/make-scenarios/review-responder) |
 | 🤖 **AI Agents & MCP** | [Invoice Extractor](https://github.com/DanielBehbudi/automation-hub/tree/main/ai-agents/invoice-extractor) · [Inbox Triage Agent](https://github.com/DanielBehbudi/automation-hub/tree/main/ai-agents/inbox-triage-agent) · [Business CRM MCP Server](https://github.com/DanielBehbudi/automation-hub/tree/main/mcp-servers/business-crm-mcp) · [Zapier Code Steps](https://github.com/DanielBehbudi/automation-hub/tree/main/zapier/code-steps) |
 
 <img src="./assets/divider.svg" width="100%" />
@@ -60,6 +61,7 @@ I'm an **Automation & AI Expert** from Düsseldorf. I automate entire business p
   <img src="https://img.shields.io/badge/n8n-0B1020?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
   <img src="https://img.shields.io/badge/Claude-0B1020?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
   <img src="https://img.shields.io/badge/ChatGPT-0B1020?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/WhatsApp-0B1020?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
   <img src="https://img.shields.io/badge/Webhooks-0B1020?style=for-the-badge&logo=webhooks&logoColor=22D3EE" alt="Webhooks" />
 </p>
 <p align="center">
