@@ -15,12 +15,9 @@
 
 I'm a **Full Stack Developer** from Düsseldorf with a background in **business management**. I like building web apps that are fast, scalable and easy to use, from a clean interface down to a solid backend.
 
-|   |   |
-|---|---|
-| 🎨 **Frontend** | React, TypeScript, Tailwind CSS, Sass |
-| ⚙️ **Backend** | Node.js, REST APIs, Postman |
-| 💼 **Mindset** | Business thinking × clean code × user experience |
-| 🌍 **Based in** | Düsseldorf, Germany |
+<p align="center">
+  <img src="./assets/about.svg" alt="Frontend, Backend, Mindset, Based in" width="100%" />
+</p>
 
 <img src="./assets/divider.svg" width="100%" />
 
@@ -47,8 +44,7 @@ I'm a **Full Stack Developer** from Düsseldorf with a background in **business 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanielBehbudi&show_icons=true&hide_border=true&border_radius=16&bg_color=0B1020&title_color=A78BFA&icon_color=22D3EE&text_color=E5E7EB&ring_color=F472B6" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=DanielBehbudi&layout=compact&hide_border=true&border_radius=16&bg_color=0B1020&title_color=A78BFA&text_color=E5E7EB" alt="Top languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DanielBehbudi&bg_color=070A13&color=E5E7EB&line=A78BFA&point=22D3EE&area=true&area_color=7C3AED&hide_border=true&radius=16&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
 </p>
 
 <p align="center">
